@@ -4,8 +4,8 @@
 
 Create 2 kinda of user Admin and User with different permission.
 
-User Requirement 
-
+**User Requirement **
+```
 1. Register in Portal 
 
 2. Login to the Portal 
@@ -19,10 +19,10 @@ User Requirement
 6. Book an appointment for test drive 
 
 7. Post the bidding price
+```
 
-
-Admin Requirement
-
+**Admin Requirement**
+```
 1. Register in the Portal
 
 2. Login to the Portal
@@ -38,10 +38,10 @@ Admin Requirement
 7. Approve or Deny the users appointment based on the bidding
 
 8. Transact the sales if price is right (depends)
+```
 
-
-Required Webpages
-
+**Required Webpages**
+```
 1. Homepage
 
 2. Dashboard
@@ -49,3 +49,4 @@ Required Webpages
 3. About Us Page
 
 4. Contact us page
+```
