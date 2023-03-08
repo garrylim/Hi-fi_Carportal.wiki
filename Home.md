@@ -1,6 +1,10 @@
-Welcome to the Hi-fi_Carportal wiki!
+# Welcome to the Hi-fi_Carportal wiki!
 
-Project Requirement
+## Project Requirement
+
+Create 2 kinda of user Admin and User with different permission.
+
+User Requirement 
 
 1. Register in Portal 
 
@@ -15,3 +19,22 @@ Project Requirement
 6. Book an appointment for test drive 
 
 7. Post the bidding price
+
+
+Admin Requirement
+
+1. Register in the Portal
+
+2. Login to the Portal
+
+3. View List of Registered Users.
+
+4. Mark a User as Admin (I might change it to moderator role)
+
+5. Activate/ Deactivate a Car post
+
+6. Update their profile
+
+7. Approve or Deny the users appointment based on the bidding
+
+8. Transact the sales if price is right (depends)
