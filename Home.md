@@ -38,3 +38,14 @@ Admin Requirement
 7. Approve or Deny the users appointment based on the bidding
 
 8. Transact the sales if price is right (depends)
+
+
+Required Webpages
+
+1. Homepage
+
+2. Dashboard
+
+3. About Us Page
+
+4. Contact us page
