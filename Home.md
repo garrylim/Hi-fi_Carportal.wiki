@@ -39,14 +39,3 @@ Create 2 kinda of user Admin and User with different permission.
 
 8. Transact the sales if price is right (depends)
 ```
-
-**Required Webpages**
-```
-1. Homepage
-
-2. Dashboard
-
-3. About Us Page
-
-4. Contact us page
-```
